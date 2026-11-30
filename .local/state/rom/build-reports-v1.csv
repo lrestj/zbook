@@ -52,6 +52,7 @@ localhost,X-Restart-Triggers-systemd-udevd,2026-11-21T18:44:53.91903855Z,0
 localhost,X-Restart-Triggers-systemd-udevd,2026-11-20T13:18:07.64327705Z,0
 localhost,X-Restart-Triggers-wpa_supplicant,2026-11-28T10:21:44.87778282Z,0
 localhost,XnView_MP-1.12.2.glibc2.34-x86_64.AppImage,2026-11-20T18:15:08.287784481Z,16
+localhost,activate,2026-11-30T16:53:41.826072804Z,0
 localhost,activate,2026-11-28T10:52:03.568205771Z,0
 localhost,activate,2026-11-28T10:27:48.31268801Z,0
 localhost,activate,2026-11-28T10:16:27.210153842Z,0
@@ -61,7 +62,6 @@ localhost,activate,2026-11-27T21:09:06.798094078Z,0
 localhost,activate,2026-11-27T20:04:06.568879843Z,0
 localhost,activate,2026-11-27T19:32:03.446025285Z,0
 localhost,activate,2026-11-27T18:33:05.057821493Z,0
-localhost,activate,2026-11-25T16:34:46.876406395Z,0
 localhost,andale32.exe,2026-11-28T10:22:18.003247739Z,1
 localhost,anyhow-1.0.105,2026-11-25T16:33:41.734531787Z,0
 localhost,app-xnsoft-360.webp,2026-11-20T18:14:51.743789654Z,0
@@ -73,6 +73,7 @@ localhost,assert_cmd-2.2.2,2026-11-25T16:33:40.048452259Z,0
 localhost,avahi-daemon-extra.conf,2026-11-28T10:21:33.697720019Z,0
 localhost,avahi-daemon.conf,2026-11-28T10:21:35.39597235Z,0
 localhost,avahi-daemon.conf,2026-11-28T10:21:33.947008157Z,0
+localhost,boot.json,2026-11-30T16:53:41.831616578Z,0
 localhost,boot.json,2026-11-28T10:26:21.062193384Z,0
 localhost,boot.json,2026-11-28T10:16:20.783140468Z,0
 localhost,boot.json,2026-11-27T20:04:08.641535873Z,0
@@ -82,7 +83,6 @@ localhost,boot.json,2026-11-23T16:31:34.234242803Z,0
 localhost,boot.json,2026-11-23T10:24:11.431300204Z,0
 localhost,boot.json,2026-11-22T14:06:32.713057742Z,0
 localhost,boot.json,2026-11-21T18:44:50.456515554Z,0
-localhost,boot.json,2026-11-20T13:18:18.894074481Z,0
 localhost,builder.pl,2026-11-28T10:21:34.181867126Z,0
 localhost,builder.pl,2026-11-28T10:16:20.848365748Z,0
 localhost,builder.pl,2026-11-27T20:03:58.670959952Z,0
@@ -95,6 +95,7 @@ localhost,builder.pl,2026-11-19T23:05:30.349329106Z,0
 localhost,cargo-vendor-dir,2026-11-28T10:22:26.398997577Z,0
 localhost,cargo-vendor-dir,2026-11-25T16:33:42.609210331Z,0
 localhost,check-mountpoints,2026-11-28T10:21:35.401971692Z,0
+localhost,check-sshd-config,2026-11-30T16:53:41.875904233Z,0
 localhost,check-sshd-config,2026-11-28T10:21:47.715453879Z,0
 localhost,check-sshd-config,2026-11-28T10:16:20.787754421Z,0
 localhost,check-sshd-config,2026-11-27T20:03:58.595464412Z,0
@@ -104,7 +105,6 @@ localhost,check-sshd-config,2026-11-23T16:31:34.239226229Z,0
 localhost,check-sshd-config,2026-11-23T10:24:11.437811759Z,0
 localhost,check-sshd-config,2026-11-23T01:07:57.272156458Z,0
 localhost,check-sshd-config,2026-11-22T14:06:32.71966905Z,0
-localhost,check-sshd-config,2026-11-19T23:05:30.160056056Z,0
 localhost,clap-4.6.10,2026-11-25T16:33:41.735449238Z,0
 localhost,clap_builder-4.6.10,2026-11-25T16:33:41.867417992Z,0
 localhost,clap_derive-4.6.9,2026-11-25T16:33:41.867949541Z,0
@@ -115,6 +115,7 @@ localhost,command-not-found,2026-11-28T10:22:24.038238507Z,0
 localhost,command-not-found,2026-11-21T18:44:50.574105782Z,0
 localhost,command-not-found,2026-11-20T13:18:03.126299988Z,0
 localhost,console-env,2026-11-28T10:21:36.214132055Z,0
+localhost,copy-extra-files,2026-11-30T16:53:41.838681042Z,0
 localhost,copy-extra-files,2026-11-28T10:21:36.566149188Z,0
 localhost,corefonts-1,2026-11-28T10:22:29.013438971Z,1
 localhost,courie32.exe,2026-11-28T10:22:20.177961082Z,1
@@ -152,6 +153,7 @@ localhost,dbus-1,2026-11-24T16:50:05.555533041Z,0
 localhost,difflib-0.4.0,2026-11-28T10:21:42.014401104Z,0
 localhost,difflib-0.4.0,2026-11-25T16:33:40.061596709Z,0
 localhost,dirs-7.0.0,2026-11-25T16:33:40.07381295Z,0
+localhost,dry-activate,2026-11-30T16:53:41.844199367Z,0
 localhost,dry-activate,2026-11-28T10:22:23.507353195Z,0
 localhost,dry-activate,2026-11-28T10:16:20.79617854Z,0
 localhost,dry-activate,2026-11-27T20:03:58.604334087Z,0
@@ -161,6 +163,7 @@ localhost,dry-activate,2026-11-23T16:31:34.244948879Z,0
 localhost,dry-activate,2026-11-23T10:24:11.444246196Z,0
 localhost,dry-activate,2026-11-22T14:06:32.728760284Z,0
 localhost,dry-activate,2026-11-19T23:05:30.160465774Z,0
+localhost,ensure-wrapper-integrity,2026-11-30T16:53:41.88387768Z,0
 localhost,ensure-wrapper-integrity,2026-11-28T10:22:14.335279948Z,0
 localhost,ensure-wrapper-integrity,2026-11-28T10:16:21.01623847Z,0
 localhost,ensure-wrapper-integrity,2026-11-27T20:03:58.806323678Z,0
@@ -170,7 +173,6 @@ localhost,ensure-wrapper-integrity,2026-11-23T16:56:05.810563329Z,0
 localhost,ensure-wrapper-integrity,2026-11-23T16:31:34.357279661Z,0
 localhost,ensure-wrapper-integrity,2026-11-23T10:24:11.453023828Z,0
 localhost,ensure-wrapper-integrity,2026-11-23T01:07:57.279732662Z,0
-localhost,ensure-wrapper-integrity,2026-11-22T21:48:41.549171967Z,0
 localhost,env_filter-2.1.0,2026-11-28T10:22:21.866064495Z,0
 localhost,env_filter-2.1.0,2026-11-25T16:33:42.237560836Z,0
 localhost,env_logger-0.11.12,2026-11-28T10:22:18.88135331Z,0
@@ -374,6 +376,7 @@ localhost,initrd-units,2026-11-28T10:26:17.710715676Z,0
 localhost,initrd-units,2026-11-27T20:04:00.7986698Z,0
 localhost,initrd-units,2026-11-25T16:29:36.061554488Z,0
 localhost,initrd-units,2026-11-20T13:18:06.159973567Z,0
+localhost,install-systemd-boot.sh,2026-11-30T16:53:42.069270993Z,0
 localhost,install-systemd-boot.sh,2026-11-28T10:22:27.000281784Z,0
 localhost,ipv6-privacy-extensions.rules,2026-11-28T10:21:40.847327187Z,0
 localhost,ipv6-privacy-extensions.rules,2026-11-28T10:21:40.825342119Z,0
@@ -457,6 +460,7 @@ localhost,nixos-system-nixos-26.11.20261121.2786a2a,2026-11-27T18:33:05.37762555
 localhost,nixos-system-nixos-26.11.20261121.2786a2a,2026-11-25T16:34:47.186857089Z,0
 localhost,nixos-system-nixos-26.11.20261121.2786a2a,2026-11-25T16:29:40.254547211Z,0
 localhost,nixos-system-nixos-26.11.20261121.2786a2a,2026-11-24T16:59:00.841510931Z,0
+localhost,nixos-system-nixos-26.11.20261124.58d0d3e,2026-11-30T16:53:42.380596345Z,0
 localhost,nixos-system-nixos-26.11.20261124.58d0d3e,2026-11-28T10:52:03.886688698Z,0
 localhost,nixos-system-nixos-26.11.20261124.58d0d3e,2026-11-28T10:27:48.614220857Z,0
 localhost,nixos-tmpfiles.d,2026-11-28T10:21:39.349949495Z,0
@@ -511,6 +515,7 @@ localhost,snmp.conf,2026-11-28T10:21:37.780424356Z,0
 localhost,ssh-root-provision.conf,2026-11-28T10:21:37.111858084Z,0
 localhost,sshd.conf-final,2026-11-28T10:21:47.447700405Z,0
 localhost,sshd.conf-settings,2026-11-28T10:21:47.308044253Z,0
+localhost,stage-2-init.sh,2026-11-30T16:53:41.889095437Z,0
 localhost,stage-2-init.sh,2026-11-28T10:21:47.711279401Z,0
 localhost,stage-2-init.sh,2026-11-28T10:16:21.196578192Z,0
 localhost,stage-2-init.sh,2026-11-27T20:03:59.353249523Z,0
@@ -554,6 +559,7 @@ localhost,system-units,2026-11-24T16:42:35.831409658Z,1
 localhost,system-units,2026-11-23T22:29:34.750571147Z,1
 localhost,system-units,2026-11-23T20:37:06.742668674Z,1
 localhost,systemd,2026-11-28T10:22:08.821812998Z,0
+localhost,systemd-boot,2026-11-30T16:53:41.996604758Z,0
 localhost,systemd-boot,2026-11-28T10:22:26.134863067Z,0
 localhost,systemd-generator-environment.json,2026-11-28T10:22:12.549270888Z,0
 localhost,systemd-generator-environment.json,2026-11-27T20:03:59.078025737Z,0
