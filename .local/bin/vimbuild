@@ -1,20 +1,13 @@
 #!/bin/bash
 set -e
 
-cat << "EOF"
-
 if [ "$EUID" -eq 0 ]; then
     echo "CHYBA: Nespouštěj tento skript přes sudo!"
     echo "Spusť ho jako běžný uživatel: ./nazev_skriptu.sh"
     exit 1
 fi
 
-sudo -v
-while true; do
-    sudo -n true
-    sleep 60
-    kill -0 "$$" || exit
-done 2>/dev/null &
+cat << "EOF"
 
 ######################
 # Instalace gvim     #
@@ -43,7 +36,13 @@ if [ -d "$HOME/.local/src/vim" ]; then
 ##############################################
 EOF
         sleep 3
-        
+        sudo -v
+        while true; do
+            sudo -n true
+            sleep 60
+            kill -0 "$$" || exit
+        done 2>/dev/null &
+
         git merge origin/master
         cd src
         make distclean || true
