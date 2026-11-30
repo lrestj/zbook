@@ -1,5 +1,5 @@
 configuration {
-    font: "Inter 13";
+    font: "Inter 15";
     modes: "drun,run,ssh";
     auto-select: true;
     matching: "prefix";

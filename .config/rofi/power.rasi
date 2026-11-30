@@ -14,7 +14,7 @@ separatorcolor:              rgba ( 239, 97, 85, 18 % );
 }
 
 configuration {
-    font: "Inter Medium 13";
+    font: "Inter Medium 14";
     auto-select: true;
     matching: "prefix";
     tokenize: false;
@@ -28,8 +28,8 @@ configuration {
 }
 
 window {
-    height: 185px;
-    width: 200px;
+    height: 198px;
+    width: 250px;
     background-color: @background;
     border:           3;
     padding:          8;
