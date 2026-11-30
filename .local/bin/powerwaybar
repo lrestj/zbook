@@ -3,9 +3,9 @@
 # Definice položek: "Název|ikona|příkaz"
 items=(
 " Zamknout|system-lock-screen|lockscreen"
-" Odhlásit|system-log-out|nfsumount && niri msg action quit --skip-confirmation"
-" Restart|system-reboot|nfsumount && loginctl reboot"
-" Vypnout|system-shutdown|nfsumount && loginctl poweroff"
+" Odhlásit|system-log-out|niri msg action quit --skip-confirmation"
+" Restart|system-reboot|systemctl reboot"
+" Vypnout|system-shutdown|systemctl poweroff"
 )
 
 # Jeden cyklus for pro přípravu menu i uložení příkazů
