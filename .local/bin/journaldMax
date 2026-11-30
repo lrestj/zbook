@@ -1,0 +1,5 @@
+sudo sed -i 's/^#\?SystemMaxUse=.*/SystemMaxUse=100M/' /etc/systemd/journald.conf
+sudo systemctl restart systemd-journald
+sudo journalctl --vacuum-size=100M
+
+#### END OF FILE ####
