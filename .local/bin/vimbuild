@@ -18,15 +18,21 @@ if [ -d /home/libor/.local/src/vim ]; then
     if [ "$LOCAL_HASH" != "$REMOTE_HASH" ]; then
         echo "##############################################"
         echo "#  Používáte verzi VIM $(vimver).$(vimpatch) #"
-        echo "#  Aktualizace k dispozici, provádím...      #"
+        echo "#  Aktualizace k dispozici ...               #"
         echo "##############################################"
-        sleep 3
+        sudo -v
+        while true; do
+            sudo -n true
+            sleep 60
+            kill -0 "$$" || exit
+        done 2>/dev/null &
         git merge origin/master
         cd src
         make distclean
         make
         sudo make install
         echo
+        clear
         echo "##########################"
         echo " Aktualizováno na verzi:  "
         echo " $(vimver).$(vimpatch)    "  
