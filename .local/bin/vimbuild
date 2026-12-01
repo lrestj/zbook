@@ -30,12 +30,11 @@ if [ -d "$HOME/.local/src/vim" ]; then
     
     if [ "$LOCAL_HASH" != "$REMOTE_HASH" ]; then
         cat << EOF
-##############################################
+###############################################
 # Používáte verzi GVIM $(vimver).$(vimpatch)  #
-# Aktualizace k dispozici, provádím...       #
-##############################################
+# Aktualizace k dispozici ...                 #
+###############################################
 EOF
-        sleep 3
         sudo -v
         while true; do
             sudo -n true
@@ -49,7 +48,7 @@ EOF
         ./configure $CONFIGURE_OPTS
         make -j$(nproc)
         sudo make install
-        
+        clear
         cat << EOF
 
 ##########################
