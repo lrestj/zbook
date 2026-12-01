@@ -100,3 +100,5 @@ Templates/
 .cargo/
 zbook/
 .config/vim/autoload/plug.vim
+.bash_logout
+fstrim.log

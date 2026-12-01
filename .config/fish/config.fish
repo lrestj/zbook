@@ -5,7 +5,7 @@ if status is-interactive
 fzf --fish | source
 
 abbr nvidiaoff "sudo bash /home/libor/.local/bin/nvidiaoff"
-abbr mkusb --set-cursor -- "sudo dd if=% of=/dev/sdb bs=4M status=progress conv=fsync"
+abbr mkusb --set-cursor -- "sudo dd if=% of=/dev/sdb bs=4M status=progress oflag=direct && sync"
 abbr vsv "sudo vsv"
 abbr pc "niri msg pick-color"
 abbr pw "niri msg pick-window"
