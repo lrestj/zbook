@@ -3,7 +3,7 @@ layer=overlay
 text-alignment=center
 background-color=#2e3440
 text-color=#d6dae4
-width=233
+width=300
 height=1030
 border-size=3
 border-color=#3307a2
@@ -13,7 +13,7 @@ max-icon-size=64
 icon-path=/usr/share/icons/Papirus-Dark:/usr/share/icons/Tango:/usr/share/icons/Adwaita:/usr/share/icons/breeze-dark
 default-timeout=3000
 ignore-timeout=0
-font=inter 11
+font=inter 12
 anchor=top-center
 
 [urgency=low]
