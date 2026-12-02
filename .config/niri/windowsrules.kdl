@@ -10,8 +10,9 @@ window-rule {
 window-rule {
     match app-id="^gparted$"
     open-floating true
-    default-column-width { fixed 356; }
+    default-column-width { fixed 360; }
     default-window-height { fixed 148; }
+    default-floating-position x=780 y=188
 }
 window-rule {
     match title="xeyes"
