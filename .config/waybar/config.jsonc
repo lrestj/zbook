@@ -82,7 +82,7 @@
     "custom/text": {
         "format":"     ",
         "tooltip-format": "Textový editor",
-        "on-click": "pkill geany || geany"
+        "on-click": "pkill xed || xed"
     },
 
    "custom/fm": {
