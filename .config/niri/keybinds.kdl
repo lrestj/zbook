@@ -8,17 +8,18 @@ binds {
     Mod+M { spawn "confm"; }
     Mod+I { spawn-sh "pkill rofi || weblinks"; }
     Mod+S { spawn "nemo"; }
-    Mod+K { spawn-sh "galculator"; }
+    Mod+K { spawn "galculator"; }
     Mod+A { spawn-sh "$TERMINAL"; }
     Alt+Y { spawn-sh "pkill rofi || exec rofi -show drun"; }
     Super+Alt+L { spawn "swaylock"; }
     Super+B { spawn-sh "$BROWSER"; }
-    Super+E { spawn-sh "wrappedvim"; }
+    Super+E { spawn "wrappedvim"; }
     Mod+Y { spawn-sh "$TERMINAL --app-id yazi -e fish -ic 'y; exec fish'"; }
-    Mod+C { spawn-sh "clipboard"; }
+    Mod+C { spawn "clipboard"; }
     Mod+Return { spawn-sh "pkill waybar || waybar"; }
-    Mod+KP_Insert { spawn-sh "centerwin"; }
-    Ctrl+Shift+W { spawn-sh "wallpaper"; }
+    Mod+KP_Insert { spawn "centerwin"; }
+    Ctrl+Shift+W { spawn "wallpaper"; }
+    Alt+U { spawn "update"; }
 
     XF86AudioRaiseVolume  allow-when-locked=true { spawn-sh "volumeup"; }
     XF86AudioLowerVolume  allow-when-locked=true { spawn-sh "volumedown"; }

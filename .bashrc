@@ -16,5 +16,6 @@ function y() {
 PS1='\[\033[1;31m\][\[\033[1;33m\]\u\[\033[1;37m\]@\[\033[1;34m\]\h \[\033[1;37m\]\w\[\033[1;31m\]]\[\033[00m\]\$ '
 
 alias ls='ls --color=auto'
+alias yay='sudo xbps-install -Su'
 
 
