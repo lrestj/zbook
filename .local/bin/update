@@ -1,3 +1,0 @@
-#!/bin/bash
- 
-$TERMINAL --app-id update -e bash -c "sudo xbps-install -Su; exec fish"
