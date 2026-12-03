@@ -1,5 +1,5 @@
 [Desktop Entry]
-Name=Update
+Name=Aktualizace systému
 Comment=System updater
 Exec=--app-id update -e bash -c "nh os switch -H zbook --update; exec fish"
 Icon=update-notifier
