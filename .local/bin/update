@@ -1,0 +1,3 @@
+#!/bin/bash
+ 
+$TERMINAL --app-id update -e bash -c "nh os switch -H zbook --update; exec fish"

@@ -9,7 +9,7 @@
           owner = "vim";
           repo = "vim";
           rev = "master";
-          hash = "sha256-DGikS2gkf5g6zMDk7UKUNPJeY2GlQEF2qNehquZvhfo=";
+          hash = "sha256-8Ds2VqY7AcSubuWS34wzx+AT9oAZ3lLKhEz8j7Y/fxE=";
         };
       });
     })

@@ -3,7 +3,7 @@
   
   inputs = {
       nixpkgs.url = "nixpkgs/nixos-unstable"; 
-      nixpkgs-stable.url = "nixpkgs/nixos-26.05"; 
+      nixpkgs-stable.url = "nixpkgs/nixos-26.11"; 
       oniri.url = "github:Antiz96/oniri";
   };
 
