@@ -1,3 +1,0 @@
-#!/bin/bash
- 
-$TERMINAL --app-id update -e bash -c "yay && echo -e '\n✔️ Hotovo, zavírám za 3s...'; sleep 3"
