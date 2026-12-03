@@ -7,9 +7,9 @@ if [[ $EUID -eq 0 ]]; then
     exit 1
 fi
 
-# Kontrola, zda už yay není nainstalovaný
-if command -v yay &> /dev/null; then
-    echo "yay je již nainstalovaný."
+# Kontrola, zda už paru není nainstalovaný
+if command -v paru &> /dev/null; then
+    echo "paru je již nainstalovaný."
     exit 0
 fi
 
@@ -20,13 +20,13 @@ sudo pacman -Syu --needed --noconfirm git base-devel
 TMP_DIR=$(mktemp -d)
 trap 'rm -rf "$TMP_DIR"' EXIT
 
-# 3. Stažení z AUR a instalace balíčku yay-bin
-git clone https://aur.archlinux.org/yay-bin.git "$TMP_DIR/yay-bin"
-cd "$TMP_DIR/yay-bin"
+# 3. Stažení z AUR a instalace balíčku paru-bin
+git clone https://aur.archlinux.org/paru-bin.git "$TMP_DIR/paru-bin"
+cd "$TMP_DIR/paru-bin"
 makepkg -si --noconfirm
 
 # 4. Ověření instalace
-yay --version
+paru --version
 
 #### END OF FILE ####
 
