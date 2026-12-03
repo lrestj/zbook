@@ -1,7 +1,6 @@
 // Niri Windows Rules //
 
 window-rule {
-    match app-id="update"
     match app-id="xfce-polkit"
     match app-id="galculator"
     match app-id="hyprpicker"
@@ -31,6 +30,7 @@ window-rule {
 window-rule {
     match app-id="btop"
     match app-id="fastfetch"
+    match app-id="update"
     open-floating true
     default-column-width { fixed 1500; }
     default-window-height { fixed 900; }
