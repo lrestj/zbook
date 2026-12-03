@@ -20,6 +20,8 @@ binds {
     Mod+KP_Insert { spawn-sh "centerwin"; }
     Ctrl+Shift+W { spawn-sh "wallpaper"; }
     Ctrl+Alt+C { spawn-sh "rm $HOME/.*.tmp"; }
+    Alt+U { spawn-sh "update"; }
+
 
     XF86AudioRaiseVolume  allow-when-locked=true { spawn-sh "volumeup"; }
     XF86AudioLowerVolume  allow-when-locked=true { spawn-sh "volumedown"; }
