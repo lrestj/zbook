@@ -19,6 +19,7 @@ abbr reb "systemctl reboot"
 abbr in "sudo pacman -S"
 abbr rem "sudo pacman -Rns"
 abbr yay "paru"
+abbr se "pacman -Ss"
 
 abbr cfg "git --git-dir=$HOME/.cfg.git/ --work-tree=$HOME"
 abbr ga "git --git-dir=$HOME/.cfg.git/ --work-tree=$HOME add"
