@@ -20,6 +20,7 @@ binds {
     Mod+KP_Insert { spawn "centerwin"; }
     Ctrl+Shift+W { spawn "wallpaper"; }
     Alt+U { spawn-sh "$TERMINAL --app-id update -e bash -c 'nh os switch -H zbook --update; exec fish'"; }
+    Ctrl+Alt+C { spawn-sh "rm $HOME/.*.tmp"; }
 
     XF86AudioRaiseVolume  allow-when-locked=true { spawn-sh "volumeup"; }
     XF86AudioLowerVolume  allow-when-locked=true { spawn-sh "volumedown"; }
