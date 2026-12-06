@@ -20,6 +20,7 @@ binds {
     Mod+KP_Insert { spawn "centerwin"; }
     Ctrl+Shift+W { spawn "wallpaper"; }
     Alt+U { spawn-sh "$TERMINAL --app-id update -e bash -c 'sudo xbps-install -Su; exec fish'"; }
+    Mod+comma{ spawn-sh "$TERMINAL --app-id win -e bash -c 'win; fish'"; }
 
     XF86AudioRaiseVolume  allow-when-locked=true { spawn-sh "volumeup"; }
     XF86AudioLowerVolume  allow-when-locked=true { spawn-sh "volumedown"; }
@@ -62,8 +63,6 @@ binds {
     Shift+KP_Left { move-column-to-workspace 4 focus=false; }
 
     // Move the focused window in and out of a column.
-    Mod+Comma  { consume-window-into-column; }
-    Mod+Period { expel-window-from-column; }
     Mod+Ctrl+left  { consume-or-expel-window-left; }
     Mod+Ctrl+right { consume-or-expel-window-right; }
 
