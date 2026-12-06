@@ -1,3 +1,7 @@
+[[plugin.prepend_preloaders]]
+url = "/nfs/Filmy Nas/**"
+run = "noop"
+
 [mgr]
 ratio = [ 2, 4, 3 ]
 show_hidden = true
