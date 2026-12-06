@@ -21,6 +21,7 @@ binds {
     Ctrl+Shift+W { spawn-sh "wallpaper"; }
     Ctrl+Alt+C { spawn-sh "rm $HOME/.*.tmp"; }
     Alt+U { spawn-sh "$TERMINAL --app-id update -e bash -c 'paru; exec fish'"; }
+    Mod+comma{ spawn-sh "$TERMINAL --app-id win -e bash -c 'win; fish'"; }
 
 
     XF86AudioRaiseVolume  allow-when-locked=true { spawn-sh "volumeup"; }
@@ -64,8 +65,6 @@ binds {
     Shift+KP_Left { move-column-to-workspace 4 focus=false; }
 
     // Move the focused window in and out of a column.
-    Mod+Comma  { consume-window-into-column; }
-    Mod+Period { expel-window-from-column; }
     Mod+Ctrl+left  { consume-or-expel-window-left; }
     Mod+Ctrl+right { consume-or-expel-window-right; }
 
