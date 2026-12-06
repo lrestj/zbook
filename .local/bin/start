@@ -12,7 +12,7 @@ echo " #                            #"
 echo " ##############################"
 
 while true; do
-    read -n 1 -s -r wm_choice
+    echo "Spustím systém za 5s ...";read -t 5 -n 1 -s -r wm_choice
     case "$wm_choice" in
         "")
             echo
