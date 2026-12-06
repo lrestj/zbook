@@ -13,7 +13,7 @@ cat << "EOF"
 EOF
 
 while true; do
-    read -r -n 1 -s wm_choice
+    echo "Spustím systém za 5s ...";read -r -t 5 -n 1 -s wm_choice
     case "$wm_choice" in
         ""|s|S)
             exec dbus-run-session /usr/bin/niri --session
