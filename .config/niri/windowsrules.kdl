@@ -2,9 +2,15 @@
 
 window-rule {
     match app-id="xfce-polkit"
-    match app-id="galculator"
     match app-id="hyprpicker"
     open-floating true
+}
+window-rule {
+    match title="galculator"
+    open-floating true
+    default-column-width { fixed 866; }
+    default-window-height { fixed 450; }
+    default-floating-position x=527 y=200
 }
 window-rule {
     match app-id="win"
