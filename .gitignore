@@ -103,3 +103,4 @@ zbook/
 .fontconfig/
 .bash_logout
 .hplip/
+hp-check.log
